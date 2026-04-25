@@ -1,0 +1,9 @@
+package lld.designpatterns.facade;
+
+// Subsystem class 3
+public class HardDrive {
+    public byte[] read(long lba, int size) {
+        System.out.println("    HardDrive: Reading " + size + " bytes from sector " + lba);
+        return new byte[size];
+    }
+}
