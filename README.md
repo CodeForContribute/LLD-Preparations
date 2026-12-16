@@ -8,12 +8,12 @@ Each solution includes clean OOP code, design patterns, and approach documentati
 
 ## Study Tracker
 
-If you want a cleaner, trackable notes sheet with direct links, use [STUDY_TRACKER.md](/Users/raushrak/Desktop/lld-interview-solutions/STUDY_TRACKER.md).
+If you want a cleaner, trackable notes sheet with direct links, use [STUDY_TRACKER.md](STUDY_TRACKER.md).
 
 ## How to Run
 
 ```bash
-cd lld-interview-solutions
+cd LLD-Preparations
 mvn compile
 
 # Run any demo
